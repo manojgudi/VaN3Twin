@@ -143,7 +143,7 @@ typedef	unsigned int	uint32_t;
 
 #if __STDC_VERSION__ >= 199901L
 #ifndef SIZE_MAX
-#define SIZE_MAX   ((~((size_t)0)) >> 1)
+#define SIZE_MAX __SIZE_MAX__
 #endif
 
 #ifndef RSIZE_MAX   /* C11, Annex K */
@@ -156,7 +156,7 @@ typedef	unsigned int	uint32_t;
 #undef  SIZE_MAX
 #undef  RSIZE_MAX
 #undef  RSSIZE_MAX
-#define SIZE_MAX   ((~((size_t)0)) >> 1)
+#define SIZE_MAX __SIZE_MAX__
 #define RSIZE_MAX   (SIZE_MAX >> 1)
 #define RSSIZE_MAX   ((ssize_t)(RSIZE_MAX >> 1))
 #endif
